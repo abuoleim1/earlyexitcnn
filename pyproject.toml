@@ -1,0 +1,17 @@
+[project]
+name = "earlyexit-cnn"
+version = "0.1.0"
+description = "Energy-aware early-exit CNN demo (CIFAR-10)"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+    "torch",
+    "torchvision",
+    "tqdm",
+    "matplotlib",
+    "numpy"
+]
+
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
